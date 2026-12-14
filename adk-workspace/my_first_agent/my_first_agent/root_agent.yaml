@@ -1,0 +1,6 @@
+name: my_first_agent
+model: gemini-3.5-flash-lite
+agent_class: LlmAgent
+instruction: You are the root agent that coordinates other agents.
+sub_agents: []
+tools: []
